@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" style="--c: #B84A39; --accent: #FFE4D6;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Biryani, Pulao, Rice &amp; Noodles — Sky Garden Family Restaurant</title>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/league-gothic-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/manrope-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sg-loader" id="sgLoader" aria-hidden="true">
+    <div class="sg-loader-inner">
+      <div id="sgLoaderText"></div>
+      <p class="sg-loader-sub">BIRYANI, PULAO &amp; NOODLES</p>
+    </div>
+  </div>
+  <header id="siteHeader"></header>
+
+  <section class="page-hero">
+    <div>
+      <span class="eyebrow">Sky Garden Kitchen · Course II</span>
+      <h1 class="page-hero-title">Biryani, Pulao &amp; Noodles</h1>
+      <p class="sec-lead">Slow-sealed Chicken Dum Biryani, Shahi Gosht &amp; Nalli Gosht Mutton Biryanis, Andhra Gongura &amp; Pachi Mirchi Pulaos, plus wok-tossed fried rice and burnt garlic noodles.</p>
+    </div>
+    <img class="page-hero-dish" src="assets/dishes/biryani.webp" alt="Chicken Dum Biryani">
+  </section>
+
+  <div class="filter-bar">
+    <div class="filter-inner">
+      <div class="chip-row" id="catChips"></div>
+      <div class="chip-row">
+        <button type="button" class="chip active" data-diet-filter="all">All</button>
+        <button type="button" class="chip" data-diet-filter="veg">Veg Only</button>
+        <button type="button" class="chip" data-diet-filter="nonveg">Non-Veg</button>
+        <button type="button" class="chip" data-diet-filter="popular">Highlights</button>
+        <button type="button" class="chip" data-diet-filter="spicy">Spicy</button>
+      </div>
+      <label class="search-box" aria-label="Search biryani and rice">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="menuSearch" type="search" placeholder="Search Dum Biryani, Mughlai, Noodles...">
+      </label>
+    </div>
+  </div>
+
+  <main class="menu-main" id="menuMain"></main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/stroke-text.js"></script>
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    window.SKY_GARDEN_APP.initPage({
+      pageId: "biryani",
+      themeColor: "#B84A39",
+      themeAccent: "#FFE4D6",
+      loaderLabel: "BIRYANI, PULAO & NOODLES",
+      categoryIds: ["biryani", "rice-noodles", "rice"]
+    });
+  </script>
+</body>
+</html>

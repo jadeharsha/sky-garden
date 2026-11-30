@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" style="--c: #7D3456; --accent: #FFD8E8;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Soups, Starters &amp; Tandoor — Sky Garden Family Restaurant</title>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/league-gothic-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/manrope-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sg-loader" id="sgLoader" aria-hidden="true">
+    <div class="sg-loader-inner">
+      <div id="sgLoaderText"></div>
+      <p class="sg-loader-sub">SOUPS, STARTERS &amp; TANDOOR</p>
+    </div>
+  </div>
+  <header id="siteHeader"></header>
+
+  <section class="page-hero">
+    <div>
+      <span class="eyebrow">Sky Garden Kitchen · Course I</span>
+      <h1 class="page-hero-title">Soups, Starters &amp; Tandoor</h1>
+      <p class="sec-lead">Wok-tossed Indo-Chinese classics like Dragon Chicken &amp; Drums of Heaven, smoky clay-oven Malai Paneer Tikka, and hot Marag &amp; Manchow soups.</p>
+    </div>
+    <img class="page-hero-dish" src="assets/dishes/dragon.webp" alt="Dragon Chicken Starter">
+  </section>
+
+  <div class="filter-bar">
+    <div class="filter-inner">
+      <div class="chip-row" id="catChips"></div>
+      <div class="chip-row">
+        <button type="button" class="chip active" data-diet-filter="all">All</button>
+        <button type="button" class="chip" data-diet-filter="veg">Veg Only</button>
+        <button type="button" class="chip" data-diet-filter="nonveg">Non-Veg</button>
+        <button type="button" class="chip" data-diet-filter="popular">Highlights</button>
+        <button type="button" class="chip" data-diet-filter="spicy">Spicy</button>
+      </div>
+      <label class="search-box" aria-label="Search starters">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="menuSearch" type="search" placeholder="Search Dragon Chicken, Paneer 65...">
+      </label>
+    </div>
+  </div>
+
+  <main class="menu-main" id="menuMain"></main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/stroke-text.js"></script>
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    window.SKY_GARDEN_APP.initPage({
+      pageId: "starters",
+      themeColor: "#7D3456",
+      themeAccent: "#FFD8E8",
+      loaderLabel: "SOUPS, STARTERS & TANDOOR",
+      categoryIds: ["soups", "starters-veg", "starters-nonveg", "tandoor-veg", "tandoor-nonveg"]
+    });
+  </script>
+</body>
+</html>

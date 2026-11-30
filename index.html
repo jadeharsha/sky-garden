@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="pre" style="--c: #B84A39; --accent: #FFE4D6;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sky Garden Family Restaurant — Tadepalligudem</title>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/league-gothic-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/manrope-latin.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/dishes/biryani.webp">
+  <link rel="preload" as="image" href="assets/dishes/salan.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sg-loader" id="sgLoader" aria-hidden="true">
+    <div class="sg-loader-inner">
+      <div id="sgLoaderText"></div>
+      <p class="sg-loader-sub">CONNPLEX CINEMAS SIGNATURE · KADAKATLA</p>
+    </div>
+  </div>
+  <main class="hero">
+    <div class="bg" id="bgA" style="--bc: #B84A39"></div>
+    <div class="bg" id="bgB" style="--bc: #7D3456"></div>
+
+    <a class="logo" href="index.html" aria-label="Sky Garden Family Restaurant home">
+      <svg viewBox="0 0 215 82" overflow="visible" aria-hidden="true">
+        <g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none">
+          <path d="M18 22 L11 15"/>
+          <path d="M35 13 L33 4"/>
+          <path d="M56 11 L60 2"/>
+          <path d="M77 16 L85 9"/>
+          <path d="M132 71 L126 78"/>
+          <path d="M153 69 L156 78"/>
+          <path d="M174 63 L182 69"/>
+        </g>
+        <text x="6" y="56" font-family="'Kaushan Script', cursive" font-size="38" fill="#fff" transform="rotate(-4 95 50)">Sky Garden</text>
+      </svg>
+    </a>
+
+    <nav class="links" aria-label="Main">
+      <a href="index.html" class="active">Home</a>
+      <a href="starters.html">Starters</a>
+      <a href="biryani.html">Biryani</a>
+      <a href="curries.html">Curries</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="menu.html">Full Menu</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+
+    <div class="icons">
+      <a class="ic call" href="tel:+917891288999" aria-label="Call Sky Garden at 078912 88999">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+      </a>
+      <button type="button" class="ic cart" data-cart-btn aria-label="Order basket, 0 items">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3.5 9h17l-1.6 10.2a1.5 1.5 0 0 1-1.5 1.3H6.6a1.5 1.5 0 0 1-1.5-1.3z"/>
+          <path d="M8 9l2.5-5M16 9l-2.5-5M9 13v4M12 13v4M15 13v4"/>
+        </svg>
+        <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+
+    <div class="stage">
+      <div class="bloom" id="bloom"></div>
+      <div class="frame" id="frame">
+        <div class="w w1" id="w1"><i>Sky</i></div>
+        <div class="prods">
+          <div class="bowl small s0 on" role="img" aria-label="Hyderabadi Mirchi Ka Salan & Mint Raita"></div>
+          <div class="bowl big s0 on" role="img" aria-label="Chicken Dum Biryani"></div>
+          <div class="bowl small s1" role="img" aria-label="Drums of Heaven 5 pieces"></div>
+          <div class="bowl big s1" role="img" aria-label="Dragon Chicken"></div>
+          <div class="bowl small s2" role="img" aria-label="Rich Gravy & Mint Dip"></div>
+          <div class="bowl big s2" role="img" aria-label="Malai Paneer Tikka"></div>
+        </div>
+        <div class="w w2" id="w2"><i>Garden</i></div>
+      </div>
+    </div>
+
+    <div class="lower">
+      <p class="para">Located in CONNPLEX CINEMAS Signature: SRI SRI · 1st floor, Sri square 164, Kadakatla. Slow dum biryanis, wok starters &amp; tandoor classics.</p>
+
+      <aside class="rest-float" aria-label="Sky Garden Restaurant Preview">
+        <div class="rest-float-imgwrap">
+          <img id="restFloatImg" src="assets/photos/interior_main.jpg" alt="Sky Garden Family Restaurant Garden Dining Hall">
+          <span id="restFloatTag" class="rest-float-tag">Garden Dining Hall</span>
+        </div>
+        <div class="rest-float-dots" role="tablist" aria-label="Restaurant views">
+          <button type="button" class="active" data-float-tab="0">Hall</button>
+          <button type="button" data-float-tab="1">Exterior</button>
+          <button type="button" data-float-tab="2">Booths</button>
+        </div>
+        <div class="rest-float-meta">
+          <strong>4.8 ★ (2,468 reviews)</strong>
+          <span>Open · Closes 10:30 PM · 078912 88999</span>
+        </div>
+        <a class="rest-float-link" href="visit.html">Explore Ambiance →</a>
+      </aside>
+
+      <div class="info">
+        <div class="slide-controls">
+          <button type="button" class="slide-btn" id="slidePrev" aria-label="Previous featured dish">‹</button>
+          <div class="slide-dots" aria-label="Featured dishes">
+            <button type="button" class="active" data-slide-dot="0" aria-label="Slide 1: Chicken Dum Biryani"></button>
+            <button type="button" data-slide-dot="1" aria-label="Slide 2: Dragon Chicken"></button>
+            <button type="button" data-slide-dot="2" aria-label="Slide 3: Malai Paneer Tikka"></button>
+          </div>
+          <button type="button" class="slide-btn" id="slideNext" aria-label="Next featured dish">›</button>
+        </div>
+        <div class="slide-cat" id="slideCat">Biryani &amp; Pulao</div>
+        <h1 class="name" id="slideName"><span>Chicken Dum </span><span>Biryani</span></h1>
+        <p class="spec" id="slideSpec">Saffron Basmati + Tender Chicken + Mirchi Ka Salan + Mint</p>
+        <div class="pills" id="slidePills">
+          <span class="pill">Bestseller</span>
+          <span class="pill">Slow Dum</span>
+        </div>
+      </div>
+
+      <div class="buy">
+        <span class="price" id="slidePrice">₹410</span>
+        <div class="step">
+          <button type="button" class="sb" id="minus" aria-label="Fewer">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 8h8"/>
+            </svg>
+          </button>
+          <span class="qty" id="qty" aria-live="polite">1</span>
+          <button type="button" class="sb" id="plus" aria-label="More">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 8h8M8 4v8"/>
+            </svg>
+          </button>
+        </div>
+        <button type="button" class="cta" id="heroOrderBtn">Add to Order</button>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#explore-menu">Explore Divided Menu ↓</a>
+  </main>
+
+  <!-- Section 2: Floating Restaurant Ambiance & Venue Info -->
+  <section class="section-surface">
+    <div class="section-wrap">
+      <span class="eyebrow">Tadepalligudem's Botanical Family Dining</span>
+      <h2 class="sec-title">Inside Sky Garden</h2>
+      <p class="sec-lead">Step up to the 1st floor of Sri Square right inside Connplex Cinemas Signature: SRI SRI. Lush suspended greenery, glowing arched family booths, and authentic multi-cuisine flavors prepared fresh daily.</p>
+
+      <div class="ambiance-grid">
+        <div class="floating-collage">
+          <div class="float-shot tall">
+            <img src="assets/photos/vibe_3.jpg" alt="Sky Garden dining hall with stained glass botanical dividers and glowing arches" loading="lazy">
+            <span class="float-caption">Botanical Glass Partitions &amp; Hanging Foliage</span>
+          </div>
+          <div class="float-stack">
+            <div class="float-shot wide">
+              <img src="assets/photos/exterior_front.jpg" alt="Sky Garden Family Restaurant exterior sign at Sri Square" loading="lazy">
+              <span class="float-caption">Sri Square · Sasi College Rd</span>
+            </div>
+            <div class="float-shot sq">
+              <img src="assets/photos/vibe_4.jpg" alt="Signature chilled mocktail served on Sky Garden placemat" loading="lazy">
+              <span class="float-caption">Crafted Mocktails &amp; Mojitos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-panel">
+          <span class="eyebrow">Visit &amp; Reservations</span>
+          <div class="fact-list">
+            <div class="fact-row">
+              <span class="fact-label">Located In</span>
+              <span class="fact-val">CONNPLEX CINEMAS Signature: SRI SRI</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-label">Address</span>
+              <span class="fact-val">1st floor, Sri square 164, Survey No, 163/2, Sasi College Rd, Kadakatla, Andhra Pradesh 534101</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-label">Hours</span>
+              <span class="fact-val">Open · Closes 10:30 PM (Monday – Sunday, 11:30 AM – 10:30 PM)</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-label">Phone &amp; Guest Rating</span>
+              <span class="fact-val"><a href="tel:+917891288999" style="text-decoration:underline;">078912 88999</a> · 4.8 ★ (2,468 Google reviews)</span>
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn-pill primary" href="visit.html">Gallery &amp; Book a Table</a>
+            <a class="btn-pill ghost" href="tel:+917891288999">Call 078912 88999</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Multi-Page Menu Divisions -->
+  <section class="section-surface-alt" id="explore-menu">
+    <div class="section-wrap">
+      <span class="eyebrow">15 Menu Categories · 170+ Dishes</span>
+      <h2 class="sec-title">Explore Menu by Course</h2>
+      <p class="sec-lead">Every dish from our full kitchen menu is cleanly divided into dedicated pages—browse by course, filter Vegetarian or Spicy options, and build your order basket.</p>
+
+      <div class="portal-grid">
+        <a class="portal-card" href="starters.html">
+          <div>
+            <span class="portal-kicker">56 Items · 5 Sections</span>
+            <h3 class="portal-title">Soups, Starters &amp; Tandoor</h3>
+            <div class="portal-tags">
+              <span class="portal-tag">Soups</span>
+              <span class="portal-tag">Starters (Veg)</span>
+              <span class="portal-tag">Starters (Non-Veg)</span>
+              <span class="portal-tag">Tandoor Veg &amp; Non-Veg</span>
+            </div>
+            <span class="portal-cta">Open Starters &amp; Tandoor →</span>
+          </div>
+          <img class="portal-img" src="assets/dishes/dragon.webp" alt="Dragon Chicken" loading="lazy">
+        </a>
+
+        <a class="portal-card" href="biryani.html">
+          <div>
+            <span class="portal-kicker">62 Items · 3 Sections</span>
+            <h3 class="portal-title">Biryani, Pulao &amp; Noodles</h3>
+            <div class="portal-tags">
+              <span class="portal-tag">Biryani &amp; Pulao</span>
+              <span class="portal-tag">Rice &amp; Noodles</span>
+              <span class="portal-tag">Jeera &amp; Curd Rice</span>
+            </div>
+            <span class="portal-cta">Open Biryani &amp; Rice →</span>
+          </div>
+          <img class="portal-img" src="assets/dishes/biryani.webp" alt="Chicken Dum Biryani" loading="lazy">
+        </a>
+
+        <a class="portal-card" href="curries.html">
+          <div>
+            <span class="portal-kicker">28 Items · 3 Sections</span>
+            <h3 class="portal-title">Curries &amp; Tandoori Breads</h3>
+            <div class="portal-tags">
+              <span class="portal-tag">Curries (Veg)</span>
+              <span class="portal-tag">Non-Veg Curries</span>
+              <span class="portal-tag">Naan, Kulcha &amp; Roti</span>
+            </div>
+            <span class="portal-cta">Open Curries &amp; Breads →</span>
+          </div>
+          <img class="portal-img" src="assets/dishes/paneer.webp" alt="Malai Paneer Tikka and Curries" loading="lazy">
+        </a>
+
+        <a class="portal-card" href="drinks.html">
+          <div>
+            <span class="portal-kicker">29 Items · 4 Sections</span>
+            <h3 class="portal-title">Desserts, Shakes &amp; Mocktails</h3>
+            <div class="portal-tags">
+              <span class="portal-tag">Apricot Delight</span>
+              <span class="portal-tag">Shakes</span>
+              <span class="portal-tag">Mocktails &amp; Mojitos</span>
+              <span class="portal-tag">Fresh Juice</span>
+            </div>
+            <span class="portal-cta">Open Desserts &amp; Drinks →</span>
+          </div>
+          <img class="portal-img" src="assets/dishes/apricot.webp" alt="Apricot Delight" loading="lazy">
+        </a>
+      </div>
+
+      <div style="margin-top:28px;display:flex;justify-content:center;">
+        <a class="btn-pill primary" href="menu.html">View Complete All-in-One Menu Directory →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/stroke-text.js"></script>
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    window.SKY_GARDEN_APP.initPage({ pageId: "home", isHero: true });
+  </script>
+</body>
+</html>
